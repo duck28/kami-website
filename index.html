@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kami — Notes, tasks and whiteboards on your Mac</title>
+    <meta
+      name="description"
+      content="A free, native Mac app for pages, tasks, whiteboards and collections. Your pages are files in a folder you choose, Obsidian vaults open in place, and the AI runs locally through Ollama."
+    />
+    <meta name="author" content="Roland Matuz" />
+    <meta name="theme-color" content="#000000" />
+    <link rel="canonical" href="https://kami.rollando.dev/" />
+    <link rel="alternate" type="text/markdown" href="https://kami.rollando.dev/llms.txt" />
+
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/logo.png" />
+
+    <link
+      rel="preload"
+      as="font"
+      type="font/woff2"
+      href="/fonts/space-grotesk-latin-var.woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      as="font"
+      type="font/woff2"
+      href="/fonts/inter-latin-var.woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      as="font"
+      type="font/woff2"
+      href="/fonts/jetbrains-mono-latin-var.woff2"
+      crossorigin
+    />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Kami" />
+    <meta property="og:title" content="Kami — Notes, tasks and whiteboards on your Mac" />
+    <meta
+      property="og:description"
+      content="A free, native Mac app for pages, tasks, whiteboards and collections. Your pages are files in a folder you choose, Obsidian vaults open in place, and the AI runs locally through Ollama."
+    />
+    <meta property="og:url" content="https://kami.rollando.dev/" />
+    <meta property="og:image" content="https://kami.rollando.dev/og.png" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Kami — Notes, tasks and whiteboards on your Mac" />
+    <meta
+      name="twitter:description"
+      content="A free, native Mac app for pages, tasks, whiteboards and collections. Your pages are files in a folder you choose, Obsidian vaults open in place, and the AI runs locally through Ollama."
+    />
+    <meta name="twitter:image" content="https://kami.rollando.dev/og.png" />
+
+    <script>
+      (function () {
+        try {
+          var storedTheme = localStorage.getItem("kami.theme");
+          var prefersLight =
+            window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches;
+          var theme =
+            storedTheme === "light" || storedTheme === "dark"
+              ? storedTheme
+              : prefersLight
+                ? "light"
+                : "dark";
+          document.documentElement.setAttribute("data-theme", theme);
+          var storedLang = localStorage.getItem("kami.lang");
+          if (storedLang === "de" || storedLang === "en") {
+            document.documentElement.lang = storedLang;
+          }
+        } catch (e) {
+          document.documentElement.setAttribute("data-theme", "dark");
+        }
+      })();
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://kami.rollando.dev/#website",
+            "url": "https://kami.rollando.dev/",
+            "name": "Kami",
+            "description": "A free, open-source notes app for macOS that keeps everything on your Mac.",
+            "inLanguage": ["en", "de"],
+            "author": { "@id": "https://rollando.ch/#person" }
+          },
+          {
+            "@type": "SoftwareApplication",
+            "@id": "https://kami.rollando.dev/#app",
+            "name": "Kami",
+            "alternateName": "Kami for Mac",
+            "applicationCategory": "ProductivityApplication",
+            "operatingSystem": "macOS 14.0+",
+            "softwareVersion": "0.1.0",
+            "license": "https://opensource.org/licenses/MIT",
+            "isAccessibleForFree": true,
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "downloadUrl": "https://github.com/duck28/kami-for-mac/releases/download/v0.1.0/Kami-0.1.0-mac.dmg",
+            "url": "https://kami.rollando.dev/",
+            "description": "A free, native Mac app for pages, tasks, whiteboards and collections. Your pages are files in a folder you choose, Obsidian vaults open in place, and the AI runs locally through Ollama.",
+            "author": { "@id": "https://rollando.ch/#person" }
+          },
+          {
+            "@type": "Person",
+            "@id": "https://rollando.ch/#person",
+            "name": "Roland Matuz",
+            "url": "https://rollando.ch/",
+            "sameAs": [
+              "https://rollando.dev/",
+              "https://rollando.ch/",
+              "https://github.com/duck28"
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
